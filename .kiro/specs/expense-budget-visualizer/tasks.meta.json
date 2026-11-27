@@ -1,0 +1,245 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Scaffold `index.html` with HTML structure and CSS layout": [
+      {
+        "executionId": "c137a239-cd8c-407f-8037-c455c8264d13",
+        "chatSessionId": "sess_3bc32e3d-0769-4c5e-8e55-385ee1e2480d",
+        "timestamp": 1795792520979
+      },
+      {
+        "executionId": "c137a239-cd8c-407f-8037-c455c8264d13",
+        "chatSessionId": "sess_3bc32e3d-0769-4c5e-8e55-385ee1e2480d",
+        "timestamp": 1795792980048
+      }
+    ],
+    "2. Implement `StorageModule`": [
+      {
+        "executionId": "b712f185-b327-44e7-b1c8-4f7584f87d1e",
+        "chatSessionId": "sess_608588de-5882-4c62-bf27-09c7937ab76e",
+        "timestamp": 1795793001901
+      },
+      {
+        "executionId": "b712f185-b327-44e7-b1c8-4f7584f87d1e",
+        "chatSessionId": "sess_608588de-5882-4c62-bf27-09c7937ab76e",
+        "timestamp": 1795795130612
+      }
+    ],
+    "2.1 Write the `StorageModule` IIFE inside the `<script>` block": [
+      {
+        "executionId": "b712f185-b327-44e7-b1c8-4f7584f87d1e",
+        "chatSessionId": "sess_608588de-5882-4c62-bf27-09c7937ab76e",
+        "timestamp": 1795793006938
+      },
+      {
+        "executionId": "b712f185-b327-44e7-b1c8-4f7584f87d1e",
+        "chatSessionId": "sess_608588de-5882-4c62-bf27-09c7937ab76e",
+        "timestamp": 1795795130237
+      }
+    ],
+    "3.1 Write the `TransactionModule` IIFE": [
+      {
+        "executionId": "41db29a4-7c92-43e6-9e84-75e0bbf65542",
+        "chatSessionId": "sess_64893c0d-e036-45bf-aa7b-27f4ee741854",
+        "timestamp": 1795795154259
+      },
+      {
+        "executionId": "41db29a4-7c92-43e6-9e84-75e0bbf65542",
+        "chatSessionId": "sess_64893c0d-e036-45bf-aa7b-27f4ee741854",
+        "timestamp": 1795795371162
+      }
+    ],
+    "3. Implement `TransactionModule`": [
+      {
+        "executionId": "41db29a4-7c92-43e6-9e84-75e0bbf65542",
+        "chatSessionId": "sess_64893c0d-e036-45bf-aa7b-27f4ee741854",
+        "timestamp": 1795795371493
+      }
+    ],
+    "4. Checkpoint — core logic complete": [
+      {
+        "executionId": "2b6775f2-60c4-4739-8099-1e66081c242e",
+        "chatSessionId": "sess_b436bc67-e815-46b8-b278-221fcb36ce99",
+        "timestamp": 1795795388183
+      },
+      {
+        "executionId": "2b6775f2-60c4-4739-8099-1e66081c242e",
+        "chatSessionId": "sess_b436bc67-e815-46b8-b278-221fcb36ce99",
+        "timestamp": 1795795453748
+      }
+    ],
+    "5.1 Write the `UIModule` IIFE": [
+      {
+        "executionId": "fcdbe241-4f47-4326-868e-3c36b957501e",
+        "chatSessionId": "sess_87f6b9bb-93b4-49ca-aae8-d6e511152041",
+        "timestamp": 1795795464383
+      },
+      {
+        "executionId": "fcdbe241-4f47-4326-868e-3c36b957501e",
+        "chatSessionId": "sess_87f6b9bb-93b4-49ca-aae8-d6e511152041",
+        "timestamp": 1795796106618
+      }
+    ],
+    "5. Implement `UIModule`": [
+      {
+        "executionId": "fcdbe241-4f47-4326-868e-3c36b957501e",
+        "chatSessionId": "sess_87f6b9bb-93b4-49ca-aae8-d6e511152041",
+        "timestamp": 1795796106873
+      }
+    ],
+    "6.1 Write the `ChartModule` IIFE": [
+      {
+        "executionId": "1ae17dc8-400f-4a1d-865a-d6defc7d77e4",
+        "chatSessionId": "sess_154a06c0-4807-48bc-8afc-1adca094aa68",
+        "timestamp": 1795796123190
+      },
+      {
+        "executionId": "1ae17dc8-400f-4a1d-865a-d6defc7d77e4",
+        "chatSessionId": "sess_154a06c0-4807-48bc-8afc-1adca094aa68",
+        "timestamp": 1795798128011
+      }
+    ],
+    "6. Implement `ChartModule`": [
+      {
+        "executionId": "1ae17dc8-400f-4a1d-865a-d6defc7d77e4",
+        "chatSessionId": "sess_154a06c0-4807-48bc-8afc-1adca094aa68",
+        "timestamp": 1795798128390
+      }
+    ],
+    "7.1 Write the `App` IIFE and `init()` bootstrap": [
+      {
+        "executionId": "21eb33ac-6bb8-40d2-88e7-54096f852f1e",
+        "chatSessionId": "sess_1490bdc9-d7a4-41c3-8fc4-d8d00c9cfe72",
+        "timestamp": 1795798141504
+      },
+      {
+        "executionId": "21eb33ac-6bb8-40d2-88e7-54096f852f1e",
+        "chatSessionId": "sess_1490bdc9-d7a4-41c3-8fc4-d8d00c9cfe72",
+        "timestamp": 1795798193202
+      }
+    ],
+    "7.2 Implement `App.handleAdd(event)` — form submit handler": [
+      {
+        "executionId": "9ce1fac5-806f-46fa-af43-55b33f7ba641",
+        "chatSessionId": "sess_f9fc4c95-0237-41a0-8518-b320dda4084e",
+        "timestamp": 1795798207111
+      },
+      {
+        "executionId": "9ce1fac5-806f-46fa-af43-55b33f7ba641",
+        "chatSessionId": "sess_f9fc4c95-0237-41a0-8518-b320dda4084e",
+        "timestamp": 1795799269437
+      }
+    ],
+    "7.3 Implement `App.handleDelete(transactionId)` — delete via event delegation": [
+      {
+        "executionId": "4e5f0e97-5495-4fe0-8ff4-72ba4ee33a8a",
+        "chatSessionId": "sess_b88b9d77-be85-4388-bb60-e017b206bf9d",
+        "timestamp": 1795799286292
+      },
+      {
+        "executionId": "4e5f0e97-5495-4fe0-8ff4-72ba4ee33a8a",
+        "chatSessionId": "sess_b88b9d77-be85-4388-bb60-e017b206bf9d",
+        "timestamp": 1795799342215
+      }
+    ],
+    "7.4 Implement `App._commit(newTransactions)`": [
+      {
+        "executionId": "1bb8bc77-6867-4b5c-a893-ad4d03153cf1",
+        "chatSessionId": "sess_5f0be316-d1a5-455e-ab94-80116ef70391",
+        "timestamp": 1795799355809
+      },
+      {
+        "executionId": "1bb8bc77-6867-4b5c-a893-ad4d03153cf1",
+        "chatSessionId": "sess_5f0be316-d1a5-455e-ab94-80116ef70391",
+        "timestamp": 1795799387254
+      }
+    ],
+    "7. Implement `App` controller and wire everything together": [
+      {
+        "executionId": "1bb8bc77-6867-4b5c-a893-ad4d03153cf1",
+        "chatSessionId": "sess_5f0be316-d1a5-455e-ab94-80116ef70391",
+        "timestamp": 1795799387613
+      }
+    ],
+    "8. Final checkpoint — full application smoke test": [
+      {
+        "executionId": "e9163ad2-1289-443a-872e-a254065358e7",
+        "chatSessionId": "sess_75988158-d066-4e73-9861-0e5e0fab1c31",
+        "timestamp": 1795799406487
+      },
+      {
+        "executionId": "e9163ad2-1289-443a-872e-a254065358e7",
+        "chatSessionId": "sess_75988158-d066-4e73-9861-0e5e0fab1c31",
+        "timestamp": 1795800914793
+      }
+    ],
+    "2.2 Write property test for `StorageModule` — round-trip consistency": [
+      {
+        "executionId": "212dec04-e92e-4c02-91a6-f9322245c92c",
+        "chatSessionId": "sess_dc305ddb-e015-42e9-b14b-f4bd7cfe40ba",
+        "timestamp": 1795803000513
+      },
+      {
+        "executionId": "212dec04-e92e-4c02-91a6-f9322245c92c",
+        "chatSessionId": "sess_dc305ddb-e015-42e9-b14b-f4bd7cfe40ba",
+        "timestamp": 1795803008391
+      }
+    ],
+    "3.2 Write property test for `TransactionModule` — empty/whitespace name rejection": [
+      {
+        "executionId": "212dec04-e92e-4c02-91a6-f9322245c92c",
+        "chatSessionId": "sess_dc305ddb-e015-42e9-b14b-f4bd7cfe40ba",
+        "timestamp": 1795803000611
+      }
+    ],
+    "3.3 Write property test for `TransactionModule` — non-positive amount rejection": [
+      {
+        "executionId": "212dec04-e92e-4c02-91a6-f9322245c92c",
+        "chatSessionId": "sess_dc305ddb-e015-42e9-b14b-f4bd7cfe40ba",
+        "timestamp": 1795803000687
+      }
+    ],
+    "3.4 Write property test for `TransactionModule` — addition increases length by exactly one": [
+      {
+        "executionId": "212dec04-e92e-4c02-91a6-f9322245c92c",
+        "chatSessionId": "sess_dc305ddb-e015-42e9-b14b-f4bd7cfe40ba",
+        "timestamp": 1795803000768
+      }
+    ],
+    "3.5 Write property test for `TransactionModule` — deletion is clean": [
+      {
+        "executionId": "212dec04-e92e-4c02-91a6-f9322245c92c",
+        "chatSessionId": "sess_dc305ddb-e015-42e9-b14b-f4bd7cfe40ba",
+        "timestamp": 1795803000825
+      }
+    ],
+    "3.6 Write property test for `TransactionModule` — balance equals sum of amounts": [
+      {
+        "executionId": "212dec04-e92e-4c02-91a6-f9322245c92c",
+        "chatSessionId": "sess_dc305ddb-e015-42e9-b14b-f4bd7cfe40ba",
+        "timestamp": 1795803000885
+      }
+    ],
+    "3.7 Write property test for `TransactionModule` — category summary covers all categories": [
+      {
+        "executionId": "212dec04-e92e-4c02-91a6-f9322245c92c",
+        "chatSessionId": "sess_dc305ddb-e015-42e9-b14b-f4bd7cfe40ba",
+        "timestamp": 1795803000949
+      }
+    ],
+    "5.2 Write property test for `UIModule` — rendered entry contains all required fields": [
+      {
+        "executionId": "212dec04-e92e-4c02-91a6-f9322245c92c",
+        "chatSessionId": "sess_dc305ddb-e015-42e9-b14b-f4bd7cfe40ba",
+        "timestamp": 1795803001026
+      }
+    ],
+    "5.3 Write property test for `UIModule` — reverse-chronological sort order": [
+      {
+        "executionId": "212dec04-e92e-4c02-91a6-f9322245c92c",
+        "chatSessionId": "sess_dc305ddb-e015-42e9-b14b-f4bd7cfe40ba",
+        "timestamp": 1795803001084
+      }
+    ]
+  }
+}
